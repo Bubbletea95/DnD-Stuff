@@ -27,7 +27,7 @@ Auf der Suche nach einer passenden Spelunke kreuzte Quinn den Weg einer alten Be
 
 Die Nacht teilte die Gefährten: Während Kyroz Unterschlupf im Anwesen einer anderen Bekannten fand, bezogen die übrigen vier Quartier in einer Taverne. Doch der Schlaf brachte keine Ruhe, denn Ikarus, Zricha und Fiona wurden von düsteren Albträumen heimgesucht.
 
-Am nächsten Morgen trafen Quinn und Zricha auf Zi, die ihnen einen geheimnisvollen Brief übergab, während Ikarus und Kyroz die erbeuteten Teile ihres Schatzes zu Gold machten. Später fanden Quinn und Zricha einen ruhigen Moment für ein einfühlsames Gespräch, in dem Zricha ihren tiefsten Ängsten Raum gab.
+Am nächsten Morgen trafen Quinn und Zricha auf Zi, die ihnen einen Brief von Nicolas übergab, während Ikarus und Kyroz die erbeuteten Teile ihres Schatzes zu Gold machten. Später fanden Quinn und Zricha einen ruhigen Moment für ein einfühlsames Gespräch, in dem Zricha ihren tiefsten Ängsten Raum gab.
 
 ### Kapitelfragment XLI
 
