@@ -38,3 +38,12 @@ Die Ruhe währte nicht lange, als Ikarus seinem Gefährten Kyroz ein seltsames S
 Die Schatten Waterdeeps liegen hinter ihnen, doch der Preis ihrer Reise brennt noch in ihren Reihen. Die Tinte trocknet, während Fiona, Ikarus, Kyroz, Quintherra und Zricha den Boden von Goldenfields betreten und dem nächsten Kapitel ihrer Bestimmung entgegenblicken...
 
 </div>
+
+## 🗝️ Gerüchte: 
+
+* Peregrin hat Sohn enterbt, der etwas gestohlen hat - Familienerbstück 
+* Alchemistische Zutaten werden geklaut 
+* Unmenschliche Schreie aus dem Anwesen
+
+## Wichtige Errungenschaften:
+* 8000 Gold
