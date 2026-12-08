@@ -35,6 +35,6 @@ Die Ruhe währte nicht lange, als Ikarus seinem Gefährten Kyroz ein seltsames S
 
 ### Der Stand der Chronik (Gegenwart)
 
-Die Schatten Waterdeeps liegen hinter ihnen, doch der Preis ihrer Reise brennt noch in ihren Reihen. Die Tinte trocknet, während die Fünf den Boden von Goldenfields betreten und dem nächsten Kapitel ihrer Bestimmung entgegenblicken...
+Die Schatten Waterdeeps liegen hinter ihnen, doch der Preis ihrer Reise brennt noch in ihren Reihen. Die Tinte trocknet, während Fiona, Ikarus, Kyroz, Quintherra und Zricha den Boden von Goldenfields betreten und dem nächsten Kapitel ihrer Bestimmung entgegenblicken...
 
 </div>
