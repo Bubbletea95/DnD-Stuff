@@ -52,4 +52,4 @@ description: "Übersicht der wichtigsten NPCs der Chroniken der Schwertküste"
 
 *Hinweis: Es werden nur Persönlichkeiten aufgeführt, denen die Gruppe bereits begegnet ist oder über die sie gesicherte Informationen besitzt.*
 
-*Bildnachweis: Die Charakterporträts wurden mithilfe von KI-Werkzeugen zur atmosphärischen Darstellung erstellt.*
+*Bildnachweis: Die Charakterporträts wurden mithilfe von KI-Werkzeugen bzw. einem [Character Creator auf Picrew](https://picrew.me/en/image_maker/2141620){:target="_blank" rel="noopener noreferrer"} zur atmosphärischen Darstellung erstellt.*
