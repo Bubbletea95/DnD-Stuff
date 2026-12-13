@@ -10,7 +10,8 @@ Die aufbereitete Webansicht läuft über **GitHub Pages** mit dem Theme **Just t
 * `index.md` – Startseite mit aktuellem Status und Vorstellung der Helden
 * `chroniken/` – Spielberichte und Übersicht der Sessions (`chroniken/index.md`, `chroniken/session-01.md`, …)
 * `brett/schwarzesBrett.md` – Quest-Übersicht und Aushänge
-* `assets/css/images/chars/` – Charakterporträts
+* `assets/images/chars/` – Charakterporträts
+* `assets/images/npcs/` - wichtigste NPCs
 * Stylesheets – Anpassungen für Pergament-Optik, Quest-Karten und Charakterkarten
 
 ## 🖼️ Bildnachweise
