@@ -12,7 +12,7 @@ description: "Startseite der Chroniken der Schwertküste"
 ---
 
 ## 📍 Aktueller Status
-Die Gruppe befindet sich derzeit in **Goldenfields** und wollen das Anwesen von Valerius untersuchen.
+Die Gruppe befindet sich derzeit in **Goldenfields** und will das Anwesen von Valerius untersuchen.
 
 ---
 
@@ -70,4 +70,4 @@ Die Gruppe befindet sich derzeit in **Goldenfields** und wollen das Anwesen von 
 
 ---
 
-*Bildnachweis: Das Porträt von Zricha stammt aus der Feder ihrer Spielerin. Die übrigen Charakterporträts wurden mithilfe von KI-Werkzeugen zur atmosphärischen Darstellung erstellt.*
+*Bildnachweis: Das Porträt von Zricha stammt aus der Feder ihrer Spielerin. Die übrigen Charakterporträts wurden mithilfe von KI-Werkzeugen bzw. Character Creator zur atmosphärischen Darstellung erstellt.*
