@@ -62,7 +62,12 @@ Die Gruppe befindet sich derzeit in **Goldenfields** und wollen das Anwesen von 
       <strong>Zricha</strong>
       <span>Aasimar / Cleric</span>
       <p>Gezeichnet von überirdischer Anmut und tiefer Überzeugung wirkt Zricha als leuchtender Anker inmitten der Dunkelheit. Ob im Gebet oder im Gefecht – ihr Glaube verleiht der Gruppe Schutz und neuen Mut.</p>
+      <small><em>Porträt gezeichnet von der Spielerin von Zricha</em></small>
     </div>
   </div>
 
 </div>
+
+---
+
+*Bildnachweis: Das Porträt von Zricha stammt aus der Feder ihrer Spielerin. Die übrigen Charakterporträts wurden mithilfe von KI-Werkzeugen zur atmosphärischen Darstellung erstellt.*
