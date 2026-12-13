@@ -103,46 +103,69 @@ html, body, .main, .main-content-wrap, .main-content, .page-content {
 }
 
 /* =========================================
-   6. Charakter-Porträts auf der Startseite
+   6. Große Charakter-Einträge auf der Startseite
    ========================================= */
 .char-list {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(330px, 1fr));
-  gap: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
   margin: 20px 0;
 }
 
 .char-item {
   display: flex;
   align-items: center;
-  gap: 18px;
+  gap: 28px;
   background-color: rgba(244, 234, 204, 0.75);
   border: 1px solid #a3865c;
-  border-radius: 6px;
-  padding: 16px 18px;
+  border-radius: 8px;
+  padding: 20px 24px;
   box-shadow: 1px 2px 6px rgba(0, 0, 0, 0.12);
 
   .char-avatar {
-    width: 150px;
-    height: 150px;
+    width: 310px;
+    height: 310px;
     object-fit: cover;
     border-radius: 50%;
-    border: 2px solid #8c2a1c;
+    border: 3px solid #8c2a1c;
     flex-shrink: 0;
   }
 
   .char-info {
-    line-height: 1.45;
+    line-height: 1.5;
 
     strong {
+      display: block;
       font-family: "Georgia", serif;
-      font-size: 1.25rem;
+      font-size: 1.5rem;
       color: #2b1e16;
+      margin-bottom: 4px;
     }
 
     span {
-      font-size: 0.96rem;
+      display: block;
+      font-size: 1rem;
       opacity: 0.88;
+      margin-bottom: 10px;
+    }
+
+    p {
+      margin: 0;
+      font-size: 0.98rem;
+    }
+  }
+}
+
+/* Auf kleineren Bildschirmen untereinander stapeln */
+@media (max-width: 720px) {
+  .char-item {
+    flex-direction: column;
+    text-align: center;
+    gap: 16px;
+
+    .char-avatar {
+      width: 210px;
+      height: 210px;
     }
   }
 }
