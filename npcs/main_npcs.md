@@ -36,6 +36,15 @@ description: "Übersicht der wichtigsten NPCs der Chroniken der Schwertküste"
     </div>
   </div>
 
+<div class="char-item">
+    <img src="{{ '/assets/images/npcs/mysenja.png' | relative_url }}" alt="Porträt von Mysenja (bzw. ihrer Gestalt)" class="char-avatar">
+    <div class="char-info">
+      <strong>Mysenja</strong>
+      <span>Quintherras Schwester / Täuscherin in ihrer Gestalt</span>
+      <p>Unter dem vertrauten Gesicht und dem scheinbar harmlosen Auftreten von Quintherras Schwester verbarg sich in Wahrheit jemand anderes. Mit falschen Angaben über Natur und Magie sowie einer finsteren Drohung gegen Quinns Familie säte diese Begegnung tiefes Misstrauen – und lässt offen, wie es wirklich um die echte Mysenja steht.</p>
+      <small><em>Porträt mit einem <a href="https://picrew.me/en/image_maker/2141620" target="_blank" rel="noopener noreferrer">Character Creator auf Picrew</a> (Maddel_art) erstellt</em></small>
+    </div>
+  </div>
 
 </div>
 
