@@ -17,7 +17,7 @@ description: "Übersicht der wichtigsten NPCs der Chroniken der Schwertküste"
 <div class="char-list">
 
 <div class="char-item">
-    <img src="{{ '/assets/images/npcs/valerius.jpg' | relative_url }}" alt="Porträt von Lord Valerius" class="char-avatar">
+    <img src="{{ '/assets/images/npcs/valerius.webp' | relative_url }}" alt="Porträt von Lord Valerius" class="char-avatar">
     <div class="char-info">
       <strong>Lord Valerius</strong>
       <span>Adeliger / Gutsherr in Goldenfields</span>
