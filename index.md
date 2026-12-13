@@ -21,7 +21,7 @@ Die Gruppe befindet sich derzeit in **Goldenfields** und wollen das Anwesen von 
 <div class="char-list">
 
   <div class="char-item">
-    <img src="{{ '/assets/images/chars/kyroz.png' | relative_url }}" alt="Porträt von Kyroz" class="char-avatar">
+    <img src="{{ '/assets/css/images/chars/kyroz.png' | relative_url }}" alt="Porträt von Kyroz" class="char-avatar">
     <div class="char-info">
       <strong>Kyroz</strong><br>
       <span>Tiefling / Sorcerer</span>
@@ -29,7 +29,7 @@ Die Gruppe befindet sich derzeit in **Goldenfields** und wollen das Anwesen von 
   </div>
 
   <div class="char-item">
-    <img src="{{ '/assets/images/chars/quintherra.png' | relative_url }}" alt="Porträt von Quintherra" class="char-avatar">
+    <img src="{{ '/assets/css/images/chars/quintherra.png' | relative_url }}" alt="Porträt von Quintherra" class="char-avatar">
     <div class="char-info">
       <strong>Quintherra</strong><br>
       <span>Variant Aasimar / Bard</span>
@@ -37,7 +37,7 @@ Die Gruppe befindet sich derzeit in **Goldenfields** und wollen das Anwesen von 
   </div>
 
   <div class="char-item">
-    <img src="{{ '/assets/images/chars/fiona.png' | relative_url }}" alt="Porträt von Fiona" class="char-avatar">
+    <img src="{{ '/assets/css/images/chars/fiona.png' | relative_url }}" alt="Porträt von Fiona" class="char-avatar">
     <div class="char-info">
       <strong>Fiona</strong><br>
       <span>Human / Ranger</span>
@@ -45,7 +45,7 @@ Die Gruppe befindet sich derzeit in **Goldenfields** und wollen das Anwesen von 
   </div>
 
   <div class="char-item">
-    <img src="{{ '/assets/images/chars/ikarus.png' | relative_url }}" alt="Porträt von Ikarus" class="char-avatar">
+    <img src="{{ '/assets/css/images/chars/ikarus.png' | relative_url }}" alt="Porträt von Ikarus" class="char-avatar">
     <div class="char-info">
       <strong>Ikarus</strong><br>
       <span>Human / Wizard</span>
@@ -53,7 +53,7 @@ Die Gruppe befindet sich derzeit in **Goldenfields** und wollen das Anwesen von 
   </div>
 
   <div class="char-item">
-    <img src="{{ '/assets/images/chars/zricha.png' | relative_url }}" alt="Porträt von Zricha" class="char-avatar">
+    <img src="{{ '/assets/css/images/chars/zricha.png' | relative_url }}" alt="Porträt von Zricha" class="char-avatar">
     <div class="char-info">
       <strong>Zricha</strong><br>
       <span>Aasimar / Cleric</span>
