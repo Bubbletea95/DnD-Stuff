@@ -17,11 +17,11 @@ description: "Übersicht der wichtigsten NPCs der Chroniken der Schwertküste"
 <div class="char-list">
 
 <div class="char-item">
-    <img src="{{ '/assets/images/npcs/valerius.webp' | relative_url }}" alt="Porträt von Valerius" class="char-avatar">
+    <img src="{{ '/assets/images/npcs/valerius.jpg' | relative_url }}" alt="Porträt von Lord Valerius" class="char-avatar">
     <div class="char-info">
-      <strong>Valerius</strong>
-      <span>Mensch / Gutsherr &amp; Hausherr in Goldenfields</span>
-      <p>Ein gesetzter, würdevoll wirkender Mann mit grauem Haar und gepflegtem Bart, gekleidet in dunkles Samtgewand mit goldbestickter Borte und schwerer Amtskette. Hinter seinem ruhigen, abwägenden Auftreten und dem weitläufigen Anwesen in Goldenfields scheinen sich Antworten zu verbergen, denen die Gruppe nun auf den Grund gehen will.</p>
+      <strong>Lord Valerius</strong>
+      <span>Adeliger / Gutsherr in Goldenfields</span>
+      <p>Ein imposanter Mann Mitte Fünfzig mit adliger Eleganz, streng zurückgekämmtem, graumeliertem Haar, tiefviolettem goldgesticktem Samtgewand und schwerem Pelzmantel. Hinter der kühlen Souveränität dessen, der Handelshäuser und Schicksale lenkt, zeigen dunkle Schatten unter den Stechaugen sowie seltsam verfärbte Finger seinen schleichenden Verfall – und die unberechenbare Kaltblütigkeit eines von Größenwahn getriebenen Geistes.</p>
       <small><em>Porträt mit KI erstellt</em></small>
     </div>
   </div>
