@@ -53,17 +53,17 @@ Die Gruppe befindet sich derzeit in **Goldenfields** und will das Anwesen von Va
       <strong>Quintherra</strong>
       <span>Variant Aasimar / Bard - College of Whispers</span>
       <p>Mit himmlischem Erbe, scharfem Verstand und der Macht ihrer Worte lenkt Quintherra nicht nur die Stimmung im Raum, sondern oft auch das Geschick ihrer Gefährten. Ihre Melodien tragen gleichermaßen Trost und verborgene Schärfe in sich.</p>
-     <small><em>Porträt mit Character Creator (https://picrew.me/en/image_maker/2141620) erstellt</em></small>
+     <small><em>Porträt mit einem [Character Creator auf Picrew](https://picrew.me/en/image_maker/2141620){:target="_blank" rel="noopener noreferrer"} erstellt</em></small>
     </div>
   </div>
 
-  <div class="char-item">
+ <div class="char-item">
     <img src="{{ '/assets/css/images/chars/zricha.jpg' | relative_url }}" alt="Porträt von Zricha" class="char-avatar">
     <div class="char-info">
       <strong>Zricha</strong>
       <span>Aasimar / Cleric - Light Domain / Wizard</span>
       <p>Gezeichnet von überirdischer Anmut und tiefer Überzeugung wirkt Zricha als leuchtender Anker inmitten der Dunkelheit. Ob im Gebet oder im Gefecht – ihr Glaube verleiht der Gruppe Schutz und neuen Mut.</p>
-      <small><em>Porträt gezeichnet von der Spielerin von Zricha</em></small>
+      <small><em>Porträt gezeichnet von der Spielerin von Zricha (<a href="https://www.instagram.com/_ivy_lvl/" target="_blank" rel="noopener noreferrer">@_ivy_lvl</a>)</em></small>
     </div>
   </div>
 
@@ -71,4 +71,4 @@ Die Gruppe befindet sich derzeit in **Goldenfields** und will das Anwesen von Va
 
 ---
 
-*Bildnachweis: Das Porträt von Zricha stammt aus der Feder ihrer Spielerin. Die übrigen Charakterporträts wurden mithilfe von KI-Werkzeugen bzw. Character Creator (https://picrew.me/en/image_maker/2141620) zur atmosphärischen Darstellung erstellt.*
+*Bildnachweis: Das Porträt von Zricha stammt aus der Feder ihrer Spielerin. Die übrigen Charakterporträts wurden mithilfe von KI-Werkzeugen bzw. einem [Character Creator auf Picrew](https://picrew.me/en/image_maker/2141620){:target="_blank" rel="noopener noreferrer"} zur atmosphärischen Darstellung erstellt.*
