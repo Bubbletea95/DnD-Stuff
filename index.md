@@ -53,7 +53,7 @@ Die Gruppe befindet sich derzeit in **Goldenfields** und will das Anwesen von Va
       <strong>Quintherra</strong>
       <span>Variant Aasimar / Bard - College of Whispers</span>
       <p>Mit himmlischem Erbe, scharfem Verstand und der Macht ihrer Worte lenkt Quintherra nicht nur die Stimmung im Raum, sondern oft auch das Geschick ihrer Gefährten. Ihre Melodien tragen gleichermaßen Trost und verborgene Schärfe in sich.</p>
-     <small><em>Porträt mit einem [Character Creator auf Picrew](https://picrew.me/en/image_maker/2141620){:target="_blank" rel="noopener noreferrer"} erstellt</em></small>
+      <small><em>Porträt mit einem <a href="https://picrew.me/en/image_maker/2141620" target="_blank" rel="noopener noreferrer">Character Creator auf Picrew</a> erstellt</em></small>
     </div>
   </div>
 
