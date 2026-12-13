@@ -17,7 +17,7 @@ description: "Übersicht der wichtigsten NPCs der Chroniken der Schwertküste"
 <div class="char-list">
 
 <div class="char-item">
-    <img src="{{ '/assets/css/images/npcs/valerius.jpg' | relative_url }}" alt="Porträt von Valerius" class="char-avatar">
+    <img src="{{ '/assets/images/npcs/valerius.webp' | relative_url }}" alt="Porträt von Valerius" class="char-avatar">
     <div class="char-info">
       <strong>Valerius</strong>
       <span>Mensch / Gutsherr &amp; Hausherr in Goldenfields</span>
@@ -27,7 +27,7 @@ description: "Übersicht der wichtigsten NPCs der Chroniken der Schwertküste"
   </div>
 
 <div class="char-item">
-    <img src="{{ '/assets/css/images/npcs/barnaby-bammel.png' | relative_url }}" alt="Porträt von Barnaby Bammel" class="char-avatar">
+    <img src="{{ '/assets/images/npcs/barnaby-bammel.webp' | relative_url }}" alt="Porträt von Barnaby Bammel" class="char-avatar">
     <div class="char-info">
       <strong>Barnaby Bammel</strong>
       <span>Mensch / Fahrender Händler &amp; Raritätensammler</span>
