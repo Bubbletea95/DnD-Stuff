@@ -20,6 +20,24 @@ Die Gruppe befindet sich derzeit in **Goldenfields** und wollen das Anwesen von 
 
 <div class="char-list">
 
+ <div class="char-item">
+    <img src="{{ '/assets/css/images/chars/fiona.png' | relative_url }}" alt="Porträt von Fiona" class="char-avatar">
+    <div class="char-info">
+      <strong>Fiona</strong>
+      <span>Human / Ranger</span>
+      <p>Aufmerksam, bodenständig und mit den Pfaden der Wildnis bestens vertraut. Fiona liest jede Spur im Unterholz und behält selbst dann einen kühlen Kopf, wenn sich Schatten über den Weg der Gruppe legen.</p>
+    </div>
+  </div>
+
+  <div class="char-item">
+    <img src="{{ '/assets/css/images/chars/ikarus.png' | relative_url }}" alt="Porträt von Ikarus" class="char-avatar">
+    <div class="char-info">
+      <strong>Ikarus</strong>
+      <span>Human / Wizard</span>
+      <p>Ein scharfsinniger Gelehrter der arkanen Künste, dessen Blick hinter die offensichtliche Fassade der Dinge dringt. Bewaffnet mit Wissen, Schriften und präziser Magie sucht Ikarus nach Antworten in den Rätseln der Schwertküste.</p>
+    </div>
+  </div>
+
   <div class="char-item">
     <img src="{{ '/assets/css/images/chars/kyroz.png' | relative_url }}" alt="Porträt von Kyroz" class="char-avatar">
     <div class="char-info">
@@ -35,24 +53,6 @@ Die Gruppe befindet sich derzeit in **Goldenfields** und wollen das Anwesen von 
       <strong>Quintherra</strong>
       <span>Variant Aasimar / Bard</span>
       <p>Mit himmlischem Erbe, scharfem Verstand und der Macht ihrer Worte lenkt Quintherra nicht nur die Stimmung im Raum, sondern oft auch das Geschick ihrer Gefährten. Ihre Melodien tragen gleichermaßen Trost und verborgene Schärfe in sich.</p>
-    </div>
-  </div>
-
-  <div class="char-item">
-    <img src="{{ '/assets/css/images/chars/fiona.png' | relative_url }}" alt="Porträt von Fiona" class="char-avatar">
-    <div class="char-info">
-      <strong>Fiona</strong>
-      <span>Human / Ranger</span>
-      <p>Aufmerksam, bodenständig und mit den Pfaden der Wildnis bestens vertraut. Fiona liest jede Spur im Unterholz und behält selbst dann einen kühlen Kopf, wenn sich Schatten über den Weg der Gruppe legen.</p>
-    </div>
-  </div>
-
-  <div class="char-item">
-    <img src="{{ '/assets/css/images/chars/ikarus.png' | relative_url }}" alt="Porträt von Ikarus" class="char-avatar">
-    <div class="char-info">
-      <strong>Ikarus</strong>
-      <span>Human / Wizard</span>
-      <p>Ein scharfsinniger Gelehrter der arkanen Künste, dessen Blick hinter die offensichtliche Fassade der Dinge dringt. Bewaffnet mit Wissen, Schriften und präziser Magie sucht Ikarus nach Antworten in den Rätseln der Schwertküste.</p>
     </div>
   </div>
 
