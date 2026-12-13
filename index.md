@@ -70,4 +70,4 @@ Die Gruppe befindet sich derzeit in **Goldenfields** und will das Anwesen von Va
 
 ---
 
-*Bildnachweis: Das Porträt von Zricha stammt aus der Feder ihrer Spielerin. Die übrigen Charakterporträts wurden mithilfe von KI-Werkzeugen bzw. Character Creator zur atmosphärischen Darstellung erstellt.*
+*Bildnachweis: Das Porträt von Zricha stammt aus der Feder ihrer Spielerin. Die übrigen Charakterporträts wurden mithilfe von KI-Werkzeugen bzw. Character Creator (https://picrew.me/en/image_maker/2141620) zur atmosphärischen Darstellung erstellt.*
