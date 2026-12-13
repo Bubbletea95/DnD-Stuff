@@ -32,6 +32,7 @@ description: "Übersicht der wichtigsten NPCs der Chroniken der Schwertküste"
       <strong>Barnaby Bammel</strong>
       <span>Mensch / Fahrender Händler &amp; Raritätensammler</span>
       <p>Ein schmaler, gestenreicher Wanderhändler mit riesigem federgeschmücktem Zylinder, Weste voller winziger Taschen und einem klappernden Planwagen voller Kuriositäten, den sein Maultier Biskuit zieht. Wer mit ihm ins Gespräch kommt, erlebt wortgewandte Anpreisungen und erstaunlich „besonderes“ Reisezubehör.</p>
+        <small><em>Porträt mit KI erstellt</em></small>
     </div>
   </div>
 
