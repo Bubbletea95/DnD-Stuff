@@ -25,7 +25,7 @@ Die Gruppe befindet sich derzeit in **Goldenfields** und wollen das Anwesen von 
     <div class="char-info">
       <strong>Kyroz</strong>
       <span>Tiefling / Sorcerer</span>
-      <p>Kurzbeschreibung zu Kyroz hier einfügen.</p>
+      <p>Ein charismatischer Tiefling, durch dessen Adern ungezähmte, feurige Magie pulsiert. Wo andere zögern, greift Kyroz nach den Funken des Arkanen – stets begleitet von einem Hauch von Gefahr und dem Glühen verborgener Macht.</p>
     </div>
   </div>
 
@@ -34,7 +34,7 @@ Die Gruppe befindet sich derzeit in **Goldenfields** und wollen das Anwesen von 
     <div class="char-info">
       <strong>Quintherra</strong>
       <span>Variant Aasimar / Bard</span>
-      <p>Kurzbeschreibung zu Quintherra hier einfügen.</p>
+      <p>Mit himmlischem Erbe, scharfem Verstand und der Macht ihrer Worte lenkt Quintherra nicht nur die Stimmung im Raum, sondern oft auch das Geschick ihrer Gefährten. Ihre Melodien tragen gleichermaßen Trost und verborgene Schärfe in sich.</p>
     </div>
   </div>
 
@@ -43,7 +43,7 @@ Die Gruppe befindet sich derzeit in **Goldenfields** und wollen das Anwesen von 
     <div class="char-info">
       <strong>Fiona</strong>
       <span>Human / Ranger</span>
-      <p>Kurzbeschreibung zu Fiona hier einfügen.</p>
+      <p>Aufmerksam, bodenständig und mit den Pfaden der Wildnis bestens vertraut. Fiona liest jede Spur im Unterholz und behält selbst dann einen kühlen Kopf, wenn sich Schatten über den Weg der Gruppe legen.</p>
     </div>
   </div>
 
@@ -52,7 +52,7 @@ Die Gruppe befindet sich derzeit in **Goldenfields** und wollen das Anwesen von 
     <div class="char-info">
       <strong>Ikarus</strong>
       <span>Human / Wizard</span>
-      <p>Kurzbeschreibung zu Ikarus hier einfügen.</p>
+      <p>Ein scharfsinniger Gelehrter der arkanen Künste, dessen Blick hinter die offensichtliche Fassade der Dinge dringt. Bewaffnet mit Wissen, Schriften und präziser Magie sucht Ikarus nach Antworten in den Rätseln der Schwertküste.</p>
     </div>
   </div>
 
@@ -61,7 +61,7 @@ Die Gruppe befindet sich derzeit in **Goldenfields** und wollen das Anwesen von 
     <div class="char-info">
       <strong>Zricha</strong>
       <span>Aasimar / Cleric</span>
-      <p>Kurzbeschreibung zu Zricha hier einfügen.</p>
+      <p>Gezeichnet von überirdischer Anmut und tiefer Überzeugung wirkt Zricha als leuchtender Anker inmitten der Dunkelheit. Ob im Gebet oder im Gefecht – ihr Glaube verleiht der Gruppe Schutz und neuen Mut.</p>
     </div>
   </div>
 
