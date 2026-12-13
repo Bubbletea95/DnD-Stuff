@@ -24,7 +24,7 @@ Die Gruppe befindet sich derzeit in **Goldenfields** und will das Anwesen von Va
     <img src="{{ '/assets/css/images/chars/fiona.jpg' | relative_url }}" alt="Porträt von Fiona" class="char-avatar">
     <div class="char-info">
       <strong>Fiona</strong>
-      <span>Human / Ranger</span>
+      <span>Human / Ranger - Beast Master</span>
       <p>Aufmerksam, bodenständig und mit den Pfaden der Wildnis bestens vertraut. Fiona liest jede Spur im Unterholz und behält selbst dann einen kühlen Kopf, wenn sich Schatten über den Weg der Gruppe legen.</p>
     </div>
   </div>
@@ -33,7 +33,7 @@ Die Gruppe befindet sich derzeit in **Goldenfields** und will das Anwesen von Va
     <img src="{{ '/assets/css/images/chars/ikarus.png' | relative_url }}" alt="Porträt von Ikarus" class="char-avatar">
     <div class="char-info">
       <strong>Ikarus</strong>
-      <span>Human / Wizard</span>
+      <span>Human / Wizard - War Magic</span>
       <p>Ein scharfsinniger Gelehrter der arkanen Künste, dessen Blick hinter die offensichtliche Fassade der Dinge dringt. Bewaffnet mit Wissen, Schriften und präziser Magie sucht Ikarus nach Antworten in den Rätseln der Schwertküste.</p>
     </div>
   </div>
@@ -42,7 +42,7 @@ Die Gruppe befindet sich derzeit in **Goldenfields** und will das Anwesen von Va
     <img src="{{ '/assets/css/images/chars/kyroz.png' | relative_url }}" alt="Porträt von Kyroz" class="char-avatar">
     <div class="char-info">
       <strong>Kyroz</strong>
-      <span>Tiefling / Wild Magic Sorcerer - Bard</span>
+      <span>Tiefling / Sorcerer - Wild Magic / Bard</span>
       <p>Ein charismatischer Tiefling, durch dessen Adern ungezähmte, feurige Magie pulsiert. Wo andere zögern, greift Kyroz nach den Funken des Arkanen – stets begleitet von einem Hauch von Gefahr und dem Glühen verborgener Macht.</p>
     </div>
   </div>
@@ -51,7 +51,7 @@ Die Gruppe befindet sich derzeit in **Goldenfields** und will das Anwesen von Va
     <img src="{{ '/assets/css/images/chars/quintherra.png' | relative_url }}" alt="Porträt von Quintherra" class="char-avatar">
     <div class="char-info">
       <strong>Quintherra</strong>
-      <span>Variant Aasimar / Bard</span>
+      <span>Variant Aasimar / Bard - College of Whispers</span>
       <p>Mit himmlischem Erbe, scharfem Verstand und der Macht ihrer Worte lenkt Quintherra nicht nur die Stimmung im Raum, sondern oft auch das Geschick ihrer Gefährten. Ihre Melodien tragen gleichermaßen Trost und verborgene Schärfe in sich.</p>
     </div>
   </div>
@@ -60,7 +60,7 @@ Die Gruppe befindet sich derzeit in **Goldenfields** und will das Anwesen von Va
     <img src="{{ '/assets/css/images/chars/zricha.jpg' | relative_url }}" alt="Porträt von Zricha" class="char-avatar">
     <div class="char-info">
       <strong>Zricha</strong>
-      <span>Aasimar / Cleric</span>
+      <span>Aasimar / Cleric - Light Domain</span>
       <p>Gezeichnet von überirdischer Anmut und tiefer Überzeugung wirkt Zricha als leuchtender Anker inmitten der Dunkelheit. Ob im Gebet oder im Gefecht – ihr Glaube verleiht der Gruppe Schutz und neuen Mut.</p>
       <small><em>Porträt gezeichnet von der Spielerin von Zricha</em></small>
     </div>
