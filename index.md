@@ -57,7 +57,7 @@ Die Gruppe befindet sich derzeit in **Goldenfields** und wollen das Anwesen von 
   </div>
 
   <div class="char-item">
-    <img src="{{ '/assets/css/images/chars/zricha.png' | relative_url }}" alt="Porträt von Zricha" class="char-avatar">
+    <img src="{{ '/assets/css/images/chars/zricha.jpg' | relative_url }}" alt="Porträt von Zricha" class="char-avatar">
     <div class="char-info">
       <strong>Zricha</strong>
       <span>Aasimar / Cleric</span>
