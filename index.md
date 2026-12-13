@@ -60,7 +60,7 @@ Die Gruppe befindet sich derzeit in **Goldenfields** und will das Anwesen von Va
     <img src="{{ '/assets/css/images/chars/zricha.jpg' | relative_url }}" alt="Porträt von Zricha" class="char-avatar">
     <div class="char-info">
       <strong>Zricha</strong>
-      <span>Aasimar / Cleric - Light Domain</span>
+      <span>Aasimar / Cleric - Light Domain / Wizard</span>
       <p>Gezeichnet von überirdischer Anmut und tiefer Überzeugung wirkt Zricha als leuchtender Anker inmitten der Dunkelheit. Ob im Gebet oder im Gefecht – ihr Glaube verleiht der Gruppe Schutz und neuen Mut.</p>
       <small><em>Porträt gezeichnet von der Spielerin von Zricha</em></small>
     </div>
