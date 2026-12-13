@@ -42,7 +42,7 @@ Die Gruppe befindet sich derzeit in **Goldenfields** und will das Anwesen von Va
     <img src="{{ '/assets/css/images/chars/kyroz.png' | relative_url }}" alt="Porträt von Kyroz" class="char-avatar">
     <div class="char-info">
       <strong>Kyroz</strong>
-      <span>Tiefling / Sorcerer</span>
+      <span>Tiefling / Wild Magic Sorcerer - Bard</span>
       <p>Ein charismatischer Tiefling, durch dessen Adern ungezähmte, feurige Magie pulsiert. Wo andere zögern, greift Kyroz nach den Funken des Arkanen – stets begleitet von einem Hauch von Gefahr und dem Glühen verborgener Macht.</p>
     </div>
   </div>
