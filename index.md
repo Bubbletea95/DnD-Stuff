@@ -21,7 +21,7 @@ Die Gruppe befindet sich derzeit in **Goldenfields** und will das Anwesen von Va
 <div class="char-list">
 
  <div class="char-item">
-    <img src="{{ '/assets/css/images/chars/fiona.jpg' | relative_url }}" alt="Porträt von Fiona" class="char-avatar">
+    <img src="{{ '/assets/images/chars/fiona.jpg' | relative_url }}" alt="Porträt von Fiona" class="char-avatar">
     <div class="char-info">
       <strong>Fiona</strong>
       <span>Human / Ranger - Beast Master</span>
@@ -30,7 +30,7 @@ Die Gruppe befindet sich derzeit in **Goldenfields** und will das Anwesen von Va
   </div>
 
   <div class="char-item">
-    <img src="{{ '/assets/css/images/chars/ikarus.png' | relative_url }}" alt="Porträt von Ikarus" class="char-avatar">
+    <img src="{{ '/assets/images/chars/ikarus.png' | relative_url }}" alt="Porträt von Ikarus" class="char-avatar">
     <div class="char-info">
       <strong>Ikarus</strong>
       <span>Human / Wizard - War Magic</span>
@@ -39,7 +39,7 @@ Die Gruppe befindet sich derzeit in **Goldenfields** und will das Anwesen von Va
   </div>
 
   <div class="char-item">
-    <img src="{{ '/assets/css/images/chars/kyroz.png' | relative_url }}" alt="Porträt von Kyroz" class="char-avatar">
+    <img src="{{ '/assets/images/chars/kyroz.png' | relative_url }}" alt="Porträt von Kyroz" class="char-avatar">
     <div class="char-info">
       <strong>Kyroz</strong>
       <span>Tiefling / Sorcerer - Wild Magic / Bard</span>
@@ -48,7 +48,7 @@ Die Gruppe befindet sich derzeit in **Goldenfields** und will das Anwesen von Va
   </div>
 
   <div class="char-item">
-    <img src="{{ '/assets/css/images/chars/quintherra.png' | relative_url }}" alt="Porträt von Quintherra" class="char-avatar">
+    <img src="{{ '/assets/images/chars/quintherra.png' | relative_url }}" alt="Porträt von Quintherra" class="char-avatar">
     <div class="char-info">
       <strong>Quintherra</strong>
       <span>Variant Aasimar / Bard - College of Whispers</span>
@@ -58,7 +58,7 @@ Die Gruppe befindet sich derzeit in **Goldenfields** und will das Anwesen von Va
   </div>
 
  <div class="char-item">
-    <img src="{{ '/assets/css/images/chars/zricha.jpg' | relative_url }}" alt="Porträt von Zricha" class="char-avatar">
+    <img src="{{ '/assets/images/chars/zricha.jpg' | relative_url }}" alt="Porträt von Zricha" class="char-avatar">
     <div class="char-info">
       <strong>Zricha</strong>
       <span>Aasimar / Cleric - Light Domain / Wizard</span>
