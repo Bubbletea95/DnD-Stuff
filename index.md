@@ -21,7 +21,7 @@ Die Gruppe befindet sich derzeit in **Goldenfields** und will das Anwesen von Va
 <div class="char-list">
 
  <div class="char-item">
-    <img src="{{ '/assets/css/images/chars/fiona.png' | relative_url }}" alt="Porträt von Fiona" class="char-avatar">
+    <img src="{{ '/assets/css/images/chars/fiona.jpg' | relative_url }}" alt="Porträt von Fiona" class="char-avatar">
     <div class="char-info">
       <strong>Fiona</strong>
       <span>Human / Ranger</span>
