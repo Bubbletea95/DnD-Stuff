@@ -12,10 +12,11 @@ Die aufbereitete Webansicht läuft über **GitHub Pages** mit dem Theme **Just t
 * `brett/schwarzesBrett.md` – Quest-Übersicht und Aushänge
 * `assets/images/chars/` – Charakterporträts
 * `assets/images/npcs/` - wichtigste NPCs
+* `assets/images/tarot/` - Tarotkarten der Spieler
 * Stylesheets – Anpassungen für Pergament-Optik, Quest-Karten und Charakterkarten
 
 ## 🖼️ Bildnachweise
-Die Charakterporträts auf der Startseite stammen teils aus der Hand von Mitspielenden und teils aus KI-Werkzeugen bzw. Character Creators zur atmosphärischen Darstellung der Runde.
+Die Charakterporträts stammen teils aus der Hand von Mitspielenden und teils aus KI-Werkzeugen bzw. Character Creators zur atmosphärischen Darstellung der Runde.
 
 ## 🛠️ Technik
 * Static Site Generator: **Jekyll** (über GitHub Pages)
