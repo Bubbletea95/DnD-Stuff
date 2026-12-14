@@ -27,7 +27,7 @@ description: "Übersicht der wichtigsten NPCs der Chroniken der Schwertküste"
   </div>
 
 <div class="char-item">
-    <img src="{{ '/assets/images/npcs/nicolas.webp' | relative_url }}" alt="Porträt von Nicolas Peregrin" class="char-avatar">
+    <img src="{{ '/assets/images/npcs/nicolas.png' | relative_url }}" alt="Porträt von Nicolas Peregrin" class="char-avatar">
     <div class="char-info">
       <strong>Nicolas Peregrin</strong>
       <span>Mensch / Sohn von Lord Valerius &amp; Abtrünniger</span>
