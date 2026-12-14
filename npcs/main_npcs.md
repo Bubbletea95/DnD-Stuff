@@ -32,7 +32,7 @@ description: "Übersicht der wichtigsten NPCs der Chroniken der Schwertküste"
       <strong>Nicolas Peregrin</strong>
       <span>Mensch / Sohn von Lord Valerius &amp; Abtrünniger</span>
       <p>Ein junger Mann Mitte zwanzig mit scharf geschnittenen, aristokratischen Zügen, zerzaustem kastanienbraunem Haar und wachsamen bernsteinfarbenen Augen, unter denen sich Schatten von Schlafmangel abzeichnen. Gekleidet in praktische, staubige Reisekleidung in Dunkelgrün und Braun, wandte er sich von seinem Vater Valerius ab, als er dessen skrupellose Machenschaften und die Gefahr durch die Aschene Hand durchschaute, um Unschuldige zu schützen.</p>
-      <small><em>Porträt mit KI erstellt</em></small>
+      <small><em>Porträt mit einem <a href="https://picrew.me/en/image_maker/2141620" target="_blank" rel="noopener noreferrer">Character Creator auf Picrew</a> erstellt</em></small>
     </div>
   </div>
   
