@@ -17,7 +17,7 @@ nav_order: -11
 
 Aufgezeichnet von den Hütern der Zeitlinien.
 
-### Kapitelfragment XXXIX Ungehörte Geschichten und neue Pfade
+### Kapitelfragment XXXIX Ungehörte Geschichten
 
 Als die Fünf endlich wieder zueinanderfanden, strahlte Kyroz eine fast ausgelassene Freude aus, als hätte er das Abenteuer seines Lebens hinter sich. Doch so sehr er seine Erlebnisse teilen wollte, stieß er auf taube Ohren – die Gedanken der anderen waren schlicht zu tief in den jüngsten Ereignissen vergraben. Stattdessen richtete Ikarus eine unerwartete Frage an Zricha und bot ihr an, Henkerin zu werden. Nach ihrer prompten Ablehnung seufzte er nur über die Mühen der Ausbildung und breitete das Thema Lehrlinge lang und ausführlich vor Quinn aus.
 
