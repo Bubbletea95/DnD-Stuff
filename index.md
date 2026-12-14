@@ -29,7 +29,7 @@ Die Gruppe befindet sich derzeit in **Goldenfields** und will das Anwesen von Va
     </div>
     <div class="tarot-slot">
       <div class="tarot-display" data-card-id="tarot-fiona">
-        <img src="{{ '/assets/images/tarot/the-hermit.jpg' | relative_url }}" alt="Tarotkarte von Fiona" class="tarot-card">
+        <img src="{{ '/assets/images/tarot/the-hermit.webp' | relative_url }}" alt="Tarotkarte von Fiona" class="tarot-card">
         <span class="tarot-status">Verfügbar</span>
       </div>
     </div>
@@ -44,7 +44,7 @@ Die Gruppe befindet sich derzeit in **Goldenfields** und will das Anwesen von Va
     </div>
     <div class="tarot-slot">
       <div class="tarot-display" data-card-id="tarot-ikarus">
-        <img src="{{ '/assets/images/tarot/the-emperor.png' | relative_url }}" alt="Tarotkarte von Ikarus" class="tarot-card">
+        <img src="{{ '/assets/images/tarot/the-emperor.jpg' | relative_url }}" alt="Tarotkarte von Ikarus" class="tarot-card">
         <span class="tarot-status">Verfügbar</span>
       </div>
     </div>
@@ -59,7 +59,7 @@ Die Gruppe befindet sich derzeit in **Goldenfields** und will das Anwesen von Va
     </div>
     <div class="tarot-slot">
       <div class="tarot-display" data-card-id="tarot-kyroz">
-        <img src="{{ '/assets/images/tarot/wheel-of-fortune.png' | relative_url }}" alt="Tarotkarte von Kyroz" class="tarot-card">
+        <img src="{{ '/assets/images/tarot/wheel-of-fortune.webp' | relative_url }}" alt="Tarotkarte von Kyroz" class="tarot-card">
         <span class="tarot-status">Verfügbar</span>
       </div>
     </div>
@@ -75,7 +75,7 @@ Die Gruppe befindet sich derzeit in **Goldenfields** und will das Anwesen von Va
     </div>
     <div class="tarot-slot">
       <div class="tarot-display" data-card-id="tarot-quintherra">
-        <img src="{{ '/assets/images/tarot/the-fool.png' | relative_url }}" alt="Tarotkarte von Quintherra" class="tarot-card">
+        <img src="{{ '/assets/images/tarot/the-fool.jpg' | relative_url }}" alt="Tarotkarte von Quintherra" class="tarot-card">
         <span class="tarot-status">Verfügbar</span>
       </div>
     </div>
@@ -91,7 +91,7 @@ Die Gruppe befindet sich derzeit in **Goldenfields** und will das Anwesen von Va
     </div>
     <div class="tarot-slot">
       <div class="tarot-display" data-card-id="tarot-zricha">
-        <img src="{{ '/assets/images/tarot/death.jpg' | relative_url }}" alt="Tarotkarte von Zricha" class="tarot-card">
+        <img src="{{ '/assets/images/tarot/death.png' | relative_url }}" alt="Tarotkarte von Zricha" class="tarot-card">
         <span class="tarot-status">Verfügbar</span>
       </div>
     </div>
